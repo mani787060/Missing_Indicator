@@ -259,14 +259,6 @@ Run the notebook cells sequentially to explore the missing-value analysis and fe
 - Evaluate indicator features using cross-validation.
 - Integrate missing-value handling into a complete preprocessing and prediction pipeline.
 
-## Author
-
-**Mani Ratan**
-
-- GitHub: [mani787060](https://github.com/mani787060)
-- LinkedIn: [Mani Ratan](https://linkedin.com/in/mani-ratan-159963289)
-- Kaggle: [mani787060](https://www.kaggle.com/mani787060)
-
 ---
 
 If you find this project useful, consider giving the repository a ⭐ on GitHub.
